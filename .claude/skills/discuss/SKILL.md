@@ -73,11 +73,13 @@ Present a design scaled to the request complexity. Include:
 ### 5. Get approval
 Ask for explicit user approval before implementation planning or execution.
 ### 6. Document the design
-If file writing is available, save the approved design to:
-`docs/plans/YYYY-MM-DD-<topic>-design.md`
-If file writing is not available, present the design doc content in chat.
+- Write the validated design to `docs/plans/YYYY-MM-DD-<topic>-design.md`
+- Use elements-of-style:writing-clearly-and-concisely skill if available
+- Commit the design document to git
 ### 7. Transition
-After approval, invoke `writing-plans` if implementation planning is needed.
+After write design, invoke `writing-plans` if implementation planning is needed.
+- Invoke the writing-plans skill to create a detailed implementation plan
+- Do NOT invoke any other skill. writing-plans is the next step.
 ## Output Structure
 
 Your output should usually include:
