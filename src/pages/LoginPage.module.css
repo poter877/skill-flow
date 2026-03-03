@@ -1,0 +1,64 @@
+/* src/pages/LoginPage.module.css */
+.wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at top, #f8fafc, #dbeafe);
+  padding: 1.5rem;
+}
+
+.card {
+  width: min(420px, 100%);
+  background: #ffffff;
+  border-radius: 1rem;
+  padding: 2.5rem;
+  box-shadow: 0 10px 35px rgba(15, 23, 42, 0.12);
+  display: grid;
+  gap: 1.25rem;
+}
+
+.title {
+  font-size: 1.75rem;
+  margin: 0;
+  color: #0f172a;
+}
+
+.label {
+  font-weight: 600;
+  color: #0f172a;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.input {
+  border: 1px solid #cbd5f5;
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+}
+
+.input:focus {
+  outline: 2px solid #2563eb;
+  border-color: transparent;
+}
+
+.helper {
+  color: #64748b;
+}
+
+.button {
+  border: none;
+  border-radius: 999px;
+  background: #2563eb;
+  color: #fff;
+  font-weight: 600;
+  padding: 0.85rem 1.5rem;
+  cursor: pointer;
+  transition: opacity 150ms ease;
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
